@@ -24,7 +24,7 @@ PAIRS = [
     # Macro / broad
     ('BRK-B', 'SPY'),
     ('QQQ', 'SPY'),
-    ('BRK-B', 'QQQ'),
+    ('^RUT', 'SPY'),
     ('GLD', 'SPY'),
     ('BTC-USD', 'SPY'),
     # Mega-cap tech vs QQQ
