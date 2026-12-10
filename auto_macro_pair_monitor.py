@@ -123,6 +123,9 @@ def main():
         for truncate_sym in ['BTC', 'NVDA', 'TQQQ', 'TSLA', 'AMZN', 'AAPL', 'META', 'GOOG', 'MSFT', 'ADBE', 'SMH', 'TSM', 'QQQ']:
             if truncate_sym in TARGET:
                 diff = diff.clip(-1, 1)
+        # RUT-specific clip (tighter range)
+        if '^RUT' in TARGET:
+            diff = diff.clip(-0.25, 0.25)
 
         latest_diff = float(diff.iloc[-1])
         latest_pct = percentile_rank(diff.values, latest_diff)
